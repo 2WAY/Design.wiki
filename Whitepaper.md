@@ -107,7 +107,7 @@ As an additional firewall, a new key pair could be used for each interaction to 
 
 ### 11. Calculations
 
-**This sections is a rough draft and should eventually explain, and/or substantiate:**
+**This sections is the roughest part of the draft, for now, and should eventually explain, and/or substantiate:**
 * Value of 1 trusted rating vs. 1M untrusted ratings;
 * Mutually untrusted connections, and mutually trusted connections;
 * Solving for WoT introduction points (piggybacking social media, biz cards, advertisement, etc.);
