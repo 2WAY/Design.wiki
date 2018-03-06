@@ -1,1 +1,0 @@
-Welcome to the 2WAY Design wiki!
