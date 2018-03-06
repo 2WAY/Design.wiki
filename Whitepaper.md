@@ -1,5 +1,9 @@
 ## 2WAY: A Peer-to-Peer Electronic Identity & Reputation Protocol (DRAFT)
 
+![Architectural Overview](https://github.com/2WAY/Design/blob/master/img/whitepaper/6_2wayd_architecture.jpg)
+
+![Legend](https://github.com/2WAY/Design/blob/master/img/whitepaper/7_2wayd_legend.jpg)
+
 ### Abstract
 
 A purely peer-to-peer version of electronic identity and reputation would allow users to issue their own cryptographic identities, have more control over data linked to these identities, who this data is shared with, where, and when, and filter for relevancy on the receiving end. Digital signatures provide part of the solution, but the main benefits are lost if a third party is still required to issue the identities. We propose a solution to the self-issuance problem using a peer-to-peer network. The network exchanges data among trusted nodes, whereby each node verifies messages against its local web of trust. The local database not only serves as proof of the sequence of events witnessed by the user, but proof that it was witnessed by one or more trusted parties. As long as the majority of nodes within a web of trust is controlled by honest nodes that are not cooperating to attack the user, they’ll generate the most warning signals and outpace attackers. The network itself requires minimal structure. Private messages and data are only shared with trusted parties after consent has been given by its creator, and having been encrypted specifically for the intended receiver. Public messages are broadcast on a best effort basis, and nodes can leave and rejoin the network at will, accepting messages from trusted nodes of what happened while they were gone.
@@ -103,6 +107,18 @@ As an additional firewall, a new key pair could be used for each interaction to 
 
 ### 11. Calculations
 
+**This sections is a rough draft and should eventually explain, and/or substantiate:**
+* Value of 1 trusted rating vs. 1M untrusted ratings;
+* Mutually untrusted connections, and mutually trusted connections;
+* Solving for WoT introduction points (piggybacking social media, biz cards, advertisement, etc.);
+* Exponential growth (degrees of separation);
+* Visualizing Sybil Swarms;
+* Cost of signing a message;
+* Cost of encrypting data;
+* Moore’s law and prediction;
+* Cost-efficiencies;
+* Risk-efficiencies.
+
 The current world population is around 7.6 billion, and it is estimated that there are some 3.5 billion Internet users. Of these 3.5 billion users, some 3.03 billion are active social media users, who each manage 7.6 social media accounts on average. The amount of social media users, between Q2 and Q3 of 2017, grew with an estimate of 121 million. In other words, a new social media account was created every 15 seconds. The average (mean) number of ‘friends’ (first degree connections) on Facebook was 155, in 2017. Another interesting fact is that Facebook Messenger and WhatsApp handle some 60 billion messages per day. We will use this data for our calculations to scale our system for global usage. [33]
 
 **Trusted vs. Untrusted Sources**
@@ -118,15 +134,3 @@ The average social media user only has several hundreds of first degree connecti
 If a user has 155 first degree connections, and each of these first degree connections has 155 first degree connections of their own, on the second degree the user would have 24.025 (155 x 155) connections. Together with the first degree connections, the user now has 24.180 (24.025 + 155) connections in their network. When the second degree connections each have 155 first degree connections, not part of the users first or second degree network, the user would have 3.723.875 (24.025 x 155) connections on the third degree, and a total amount of 3.748.055 (3.748.055 + 24.180) connections in their first to third degree network. If these third degree connections have 155 connections of their own, that aren’t part of the user’s first to third degree network, the user will have 580.948.525 (3.723.875 x 155) fourth degree connections. If these fourth degree connections have 155 connections each, not connected to the user’s first to fourth degree network, the user will have 90.047.021.375 (580.948.525 x 155) fifth degree connections. And finally, when the user’s fifth degree connections each have 155 connections that are not-existent in the user’s first to fifth degree network, the user will have 13.957.288.313.125 (90.047.021.375 x 155) sixth degree connections.
 
 On average, any user would be connected to any other user by not more than four or five degrees. From this perspective, in the foreseeable future, it seems not only all humans are connected within six degrees, but also all machines. In our model it is not our goal to connect everyone to everything, but rather to connect users with all of their trusted connections, services, and devices. 
-
-**To explain:**
-* Value of 1 trusted rating vs. 1M untrusted ratings;
-* Mutually untrusted connections, and mutually trusted connections;
-* Solving for WoT introduction points (piggybacking social media, biz cards, advertisement, etc.);
-* Exponential growth (degrees of separation);
-* Visualizing Sybil Swarms;
-* Cost of signing a message;
-* Cost of encrypting data;
-* Moore’s law and prediction;
-* Cost-efficiencies;
-* Risk-efficiencies.
