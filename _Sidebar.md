@@ -1,14 +1,10 @@
-### Design
-
-***
+## Design
 
 * Backend
 * Front-end
 
 
-### Examples
-
-***
+## Examples
 
 * Use Case 1
 * Use Case 2
