@@ -1,9 +1,5 @@
 ## 2WAY: A Peer-to-Peer Electronic Identity & Reputation Protocol (DRAFT)
 
-![Architectural Overview](https://github.com/2WAY/Design/blob/master/img/whitepaper/6_2wayd_architecture.jpg)
-
-![Legend](https://github.com/2WAY/Design/blob/master/img/whitepaper/7_2wayd_legend.jpg)
-
 ### Abstract
 
 A purely peer-to-peer version of electronic identity and reputation would allow users to issue their own cryptographic identities, have more control over data linked to these identities, who this data is shared with, where, and when, and filter for relevancy on the receiving end. Digital signatures provide part of the solution, but the main benefits are lost if a third party is still required to issue the identities. We propose a solution to the self-issuance problem using a peer-to-peer network. The network exchanges data among trusted nodes, whereby each node verifies messages against its local web of trust. The local database not only serves as proof of the sequence of events witnessed by the user, but proof that it was witnessed by one or more trusted parties. As long as the majority of nodes within a web of trust is controlled by honest nodes that are not cooperating to attack the user, they’ll generate the most warning signals and outpace attackers. The network itself requires minimal structure. Private messages and data are only shared with trusted parties after consent has been given by its creator, and having been encrypted specifically for the intended receiver. Public messages are broadcast on a best effort basis, and nodes can leave and rejoin the network at will, accepting messages from trusted nodes of what happened while they were gone.
