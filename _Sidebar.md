@@ -7,7 +7,7 @@
 ## Examples (TBD)
 
 * WoT Introduction Points
-* Identity Wallet
+* HD Identity Wallet
 * Identity Documents
 * One-Way Authentication
 * Multi-Factor Authentication
