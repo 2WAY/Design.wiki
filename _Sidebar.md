@@ -1,6 +1,7 @@
 ## Design
 
 * [Whitepaper](https://github.com/2WAY/Design/wiki/Whitepaper)
+* [FAQ](https://github.com/2WAY/Design/wiki/FAQ)
 
 
 ## Examples (TBD)
