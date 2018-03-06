@@ -3,6 +3,21 @@
 * [Whitepaper](https://github.com/2WAY/Design/wiki/Whitepaper)
 
 
-## Examples
+## Examples (TBD)
 
-* TBA
+* WoT Introduction Points
+* Identity Wallet
+* Identity Documents
+* One-Way Authentication
+* Multi-Factor Authentication
+* Content Filters
+* Spam Filters
+* Emergency Alerts
+* Data Discovery and Retrieval
+* Verifying Binaries
+* Multi-Sig PKI
+* Trust-Based Mesh-Routing
+* Social Networking
+* HPKP Fix
+* Neuralink, etc.
+* Internet of Things
