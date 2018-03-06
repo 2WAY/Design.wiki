@@ -134,3 +134,11 @@ On average, any user would be connected to any other user by not more than four 
 ### 12. Conclusion
 
 We have proposed a system for human and machine readable electronic identity & reputation without relying on trust. We started with the usual framework of identities made from digital signatures, which provides strong control of ownership, but is incomplete without a way to allow for self-issuance. To solve this, we proposed a peer-to-peer network using the web of trust to record a private history of messages that quickly become computationally impractical for an attacker to change if honest nodes propagate most messages. The network is robust in its structured simplicity. Nodes work all at once with little coordination. They need to be identified, since messages are routed to particular places, except for when they are delivered on a best effort basis. Nodes can leave and rejoin the network at will, accepting messages from their web of trust as proof of what happened while they were gone. Users vote with subjectivity, expressing their acceptance of valid identities and attributes by working on extending them and rejecting invalid identities and attributes. Any needed rules and incentives can be enforced with this mechanism.
+
+### 13. Acknowledgments
+
+[add many people here]
+
+### References
+
+[add proper references]
