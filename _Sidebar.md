@@ -1,6 +1,6 @@
 ## Design
 
-* Whitepaper
+* [Whitepaper](https://github.com/2WAY/Design/wiki/Whitepaper)
 * Functional Design
 
 
