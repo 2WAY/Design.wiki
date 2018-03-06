@@ -1,7 +1,7 @@
 ## Design
 
-* Backend
-* Front-end
+* Whitepaper
+* Functional Design
 
 
 ## Examples
